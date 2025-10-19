@@ -40,9 +40,9 @@ Creo en el aprendizaje continuo y en aplicar tecnología de forma práctica para
 
 ## 🤝 Conecta conmigo
 
-- 💼 [LinkedIn](https://www.linkedin.com/) *(agrega aquí tu enlace personalizado)*  
+- 💼 [LinkedIn](https://www.linkedin.com/)
 - 🐙 [GitHub](https://github.com/Cdavid703)  
-- ✉️ Contacto: *(puedes poner tu correo si lo deseas)*
+- ✉️ Contacto: *cdavid.jaramillo@gmail.com*
 
 ---
 
