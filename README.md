@@ -2,7 +2,7 @@
 
 **Industrial Engineer × Full Stack Developer × Financial Automation**  
 Building systems that eliminate manual work — from SAP integrations to real-time web apps.  
-📍 Medellín, Colombia · 🌐 Bilingual ES/EN
+📍 Medellín, Colombia · 🌐 trilingual ES/EN/FR
 
 ---
 
