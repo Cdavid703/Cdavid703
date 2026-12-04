@@ -1,7 +1,7 @@
 # David Jaramillo · Cdavid703
 
-**Finance process automation (Order to Cash) × Python & web developer × language teacher**
-I build the tools my team runs on — SAP-connected desktop apps at work, and web and mobile products on my own.
+**Finance process automation (Order to Cash) × Python & web developer × language teacher**  
+I build the tools my team runs on — SAP-connected desktop apps at work, and web and mobile products on my own.  
 📍 Medellín, Colombia · 🌐 Español · English B2 · Français C1 · 🔗 [cdavidjaramillo.tech](https://cdavidjaramillo.tech)
 
 ---
